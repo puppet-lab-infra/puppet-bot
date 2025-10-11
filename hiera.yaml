@@ -1,11 +1,12 @@
 
 version: 5
 defaults:
+# The 'datadir' setting specifies the directory where Hiera looks for data files.
   datadir: data
   data_hash: yaml_data
 
 hierarchy:
-  - mname: "Per-node data"
+  - name: "Per-node data"
     path: "nodes/%{trusted.certname}.yaml"
   - name: "Common data"
     path: "common.yaml"
