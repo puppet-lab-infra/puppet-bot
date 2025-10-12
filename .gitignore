@@ -1,17 +1,19 @@
-# Puppet control repo ignore list
-/etc/puppetlabs/puppet/ssl/
-/opt/puppetlabs/server/data/puppetserver/ssl/
-/var/lib/puppet/reports/
-/var/lib/puppet/facts/
-/opt/puppetlabs/puppet/cache/
-/var/log/puppetlabs/
-/var/cache/r10k/
-/tmp/r10k*
-pkg/
+# Ignore local artifacts
+.metadata
 *.swp
-*.bak
+
+# Ignore temporary files
 *.tmp
-.vscode/
-.idea/
-__pycache__/
-*.pyc
+*.bak
+
+# Ignore r10k deployment files
+Puppetfile.lock
+
+# Ignore environment cache
+.environment
+.r10k-deploy.json
+
+# Ignore log files
+/logs/
+/tmp/
+
