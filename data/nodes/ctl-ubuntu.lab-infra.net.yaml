@@ -1,3 +1,4 @@
 ---
 # Node-specific Hiera data for ctl-ubuntu
 # You can put overrides here if needed
+{}
