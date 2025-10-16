@@ -1,2 +1,2 @@
-message: "hello from hiera"
-text_message: "This is deployed from GIT"
+---
+test_message: "This is deployed from GIT!"
